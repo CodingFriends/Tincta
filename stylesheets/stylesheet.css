@@ -225,23 +225,9 @@ a {
 .site-footer {
   padding-top: 2rem;
   margin-top: 2rem;
+  font-size: 0.75rem;
+  color: #819198;
   border-top: solid 1px #eff0f1; }
-
-.site-footer-owner {
-  display: block;
-  font-weight: bold; }
-
-.site-footer-credits {
-  color: #819198; }
-
-@media screen and (min-width: 64em) {
-  .site-footer {
-    font-size: 1rem; } }
-
-@media screen and (min-width: 42em) and (max-width: 64em) {
-  .site-footer {
-    font-size: 1rem; } }
-
-@media screen and (max-width: 42em) {
-  .site-footer {
-    font-size: 0.9rem; } }
+  .site-footer a {
+    color: inherit;
+    text-decoration: underline; }
